@@ -1,6 +1,6 @@
 ### thanks very much
 
-today, in the morning, I finished my first program on the class called "Data Structure". It's the most efficient program for me to code. I just fell so happy and confident to make it, so I have to put my feeling there right now
+today, in the morning, I finished my first program on the class called "Data Structure". This is my most efficient programming. Felling so happy and confident to make it, I have to put my feeling there right now
 
 
 ### 1. you must thinking critically and carefully before you coding
